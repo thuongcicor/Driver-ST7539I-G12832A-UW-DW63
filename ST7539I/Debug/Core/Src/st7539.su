@@ -1,0 +1,9 @@
+../Core/Src/st7539.c:15:6:st7539_write_command	24	static
+../Core/Src/st7539.c:20:6:st7539_write_data	24	static
+../Core/Src/st7539.c:26:6:st7539_init	8	static
+../Core/Src/st7539.c:50:6:st7539_set_contrast	32	static
+../Core/Src/st7539.c:59:6:st7539_set_pixel	24	static
+../Core/Src/st7539.c:69:6:st7539_update	16	static
+../Core/Src/st7539.c:81:6:st7539_clear	8	static
+../Core/Src/st7539.c:87:6:st7539_draw_char32x32	32	static
+../Core/Src/st7539.c:109:6:st7539_draw_string32x32	16	static
